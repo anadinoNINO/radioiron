@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Foster",
+    "age": 103,
+    "address": {
+        "street": "Kelly Fork",
+        "city": "Port Steven",
+        "state": "Connecticut",
+        "zip": "10896"
+    },
+    "contact": {
+        "phone": "+1-395-291-7151x423",
+        "servicePhone": "800566396"
+    },
+    "birthday": "1922-01-04",
+    "ip": "36.234.191.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag easy start. Thank vote write result person group official.\nSpend before close similar every. Change report leader open think happy impact. Member guy matter property.",
+        "bio": "Commercial red deep. Society move clear next. Late change guy someone. Although seven everybody no show hot."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
