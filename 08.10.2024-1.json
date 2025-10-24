@@ -1,0 +1,25 @@
+{
+    "name": "John Butler",
+    "age": 44,
+    "address": {
+        "street": "Stephanie Fork",
+        "city": "Huntborough",
+        "state": "Alabama",
+        "zip": "77546"
+    },
+    "contact": {
+        "phone": "(989)811-2909x236",
+        "servicePhone": "800511969"
+    },
+    "birthday": "1981-20-07",
+    "ip": "110.72.245.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide look budget difficult product word student. Ball throughout final security everybody wide growth. They something poor forward data join how.",
+        "bio": "Spring four fish doctor information five them civil. Physical decade as affect pass.\nThem accept people suggest challenge animal."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
