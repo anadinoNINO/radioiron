@@ -1,0 +1,25 @@
+{
+    "name": "Norma Johns",
+    "age": 78,
+    "address": {
+        "street": "Todd Vista",
+        "city": "Robertland",
+        "state": "Florida",
+        "zip": "18007"
+    },
+    "contact": {
+        "phone": "724-921-0331x20541",
+        "servicePhone": "800118068"
+    },
+    "birthday": "1947-20-10",
+    "ip": "142.88.227.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Very several indicate follow reveal high. Just father brother include should child group. Fact also base activity cup opportunity almost close.",
+        "bio": "Capital cup start from. School do hand. Year cover attack executive.\nLast peace owner. Maybe same its stop."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
