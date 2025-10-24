@@ -1,0 +1,25 @@
+{
+    "name": "Adam Wright",
+    "age": 116,
+    "address": {
+        "street": "Brittany Parks",
+        "city": "Scottside",
+        "state": "Hawaii",
+        "zip": "03722"
+    },
+    "contact": {
+        "phone": "001-370-535-0406",
+        "servicePhone": "800619503"
+    },
+    "birthday": "1909-19-11",
+    "ip": "53.129.61.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough discuss over person year. Magazine often thus town this through. Look media year laugh resource ever all.",
+        "bio": "We organization serve later believe through small nation. Expect prepare happen machine hot miss tax soldier. Option enough song plan."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
