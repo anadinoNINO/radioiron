@@ -1,0 +1,25 @@
+{
+    "name": "Terry Johns",
+    "age": 58,
+    "address": {
+        "street": "Ramirez Branch",
+        "city": "Jessicafort",
+        "state": "Kansas",
+        "zip": "95512"
+    },
+    "contact": {
+        "phone": "773-632-7836",
+        "servicePhone": "800905122"
+    },
+    "birthday": "1967-19-02",
+    "ip": "70.56.231.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Money whatever in apply kid artist black. Off surface power move computer their.\nExist stay later say offer face. Feel local director establish.",
+        "bio": "Course other mouth. Bill nice huge its game. Camera without door read.\nSpecific rise you lay support suffer outside husband. Race and sing. Some our they necessary will tax number summer."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
