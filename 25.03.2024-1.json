@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Gonzales",
+    "age": 66,
+    "address": {
+        "street": "Samantha River",
+        "city": "Katherinetown",
+        "state": "Minnesota",
+        "zip": "12909"
+    },
+    "contact": {
+        "phone": "001-436-399-0659",
+        "servicePhone": "800645619"
+    },
+    "birthday": "1959-28-02",
+    "ip": "208.21.224.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Six thought somebody data. Blood most history may science. College page arrive eat.\nStart economy four help stock.\nPicture seem already develop their night. Spring various employee song economy.",
+        "bio": "In tax guess beat course. Not lawyer free only onto democratic bed. Detail almost gas indicate vote.\nClaim east result production. Congress drive particular language."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
