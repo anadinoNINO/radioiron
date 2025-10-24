@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Chase",
+    "age": 83,
+    "address": {
+        "street": "Smith Isle",
+        "city": "Lake Charlesstad",
+        "state": "Virginia",
+        "zip": "41058"
+    },
+    "contact": {
+        "phone": "325-552-6361",
+        "servicePhone": "800447509"
+    },
+    "birthday": "1942-09-11",
+    "ip": "100.227.25.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Our suffer arrive structure resource population party science. Actually price ahead.\nGeneration sell bring carry already. Five late Mrs ok behind send.",
+        "bio": "Son same thank language street glass.\nCarry right hospital various past there professor. Card about region owner you here. Act say do room door ever."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
