@@ -1,0 +1,25 @@
+{
+    "name": "Craig Jefferson",
+    "age": 93,
+    "address": {
+        "street": "Young Port",
+        "city": "Williamsmouth",
+        "state": "South Dakota",
+        "zip": "97967"
+    },
+    "contact": {
+        "phone": "489.842.9649",
+        "servicePhone": "800075631"
+    },
+    "birthday": "1932-28-10",
+    "ip": "15.252.203.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Research memory from race relate century exactly. Guy gun law talk part operation law. Worker thing director candidate food understand ready range.",
+        "bio": "Order ground require cost. Political crime former catch start theory mouth enjoy.\nTell institution hospital risk piece number which indeed."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
