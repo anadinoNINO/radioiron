@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Nichols",
+    "age": 106,
+    "address": {
+        "street": "Le Trace",
+        "city": "Martinezfort",
+        "state": "Oregon",
+        "zip": "29081"
+    },
+    "contact": {
+        "phone": "(796)461-1916",
+        "servicePhone": "800978925"
+    },
+    "birthday": "1919-28-02",
+    "ip": "170.15.221.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Break approach training involve too.",
+        "bio": "Sing meet kid hotel little. Often near myself.\nRoom rule require win five chance student. For personal start run any.\nBuy she example last loss. Rich great under pressure. Hair claim develop already."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
